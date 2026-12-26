@@ -5,7 +5,7 @@ description: Step-by-step guide for building Simplified Chinese (简体中文, m
 
 # Simplified Chinese Game Localization Patch Skill
 
-A guide for turning English PC games into mainland Simplified Chinese with a patch. It was derived from a skill written after localizing about 100 games into Japanese. Japanese and Chinese share the hard engineering problems (double-byte text, thousands of glyphs, no spaces between words), so the engine techniques, encoding tricks, glyph supply and line breaking carry over closely; language, vocabulary, punctuation and grammar were rewritten for Chinese. Game titles in parentheses name the game where a technique or lesson came from; use them as leads when you meet a similar engine.
+A guide for turning English PC games into mainland Simplified Chinese with a patch. It was derived from a skill written after localizing about 250 games into Japanese. Japanese and Chinese share the hard engineering problems (double-byte text, thousands of glyphs, no spaces between words), so the engine techniques, encoding tricks, glyph supply and line breaking carry over closely; language, vocabulary, punctuation and grammar were rewritten for Chinese. Game titles in parentheses name the game where a technique or lesson came from; use them as leads when you meet a similar engine.
 
 ## Rules
 
@@ -83,6 +83,7 @@ Details live in references/. Read only what the current stage needs.
 Share one glossary across a series.
 
 ### 5. Testing
+- **Acceptance evidence**: 0 untranslated strings, 0 format-check errors, 0 mismatches between the drawn-text log and the translation, 100% of the lines read in the bilingual review, and source/target pictures of the main screens side by side. For anything left over, write the count and the reason.
 - Test builds get a unique window title, input through shared memory, and a drawn-text log (drawn.txt).
 - Capture the screen from the back buffer or the SDL surface.
 - Read drawn text at full size and compare it with the translation: look for boxes, wrong characters from a misaligned byte pair, 避头尾 violations, Traditional or Japanese glyph shapes, truncation and overflow.
